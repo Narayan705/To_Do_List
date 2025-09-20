@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <style>
+        /* Overall page styling */
+        body {
+            background-image: repeating-radial-gradient(circle at center,#a894bb,#88b240);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Main To-Do container */
+        .main {
+            background-image: repeating-radial-gradient(circle at center,#3169c8,#9bd9c2);
+            max-width: 500px;
+            margin: 8rem auto;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        /* Heading */
+        .heading {
+            text-align: center;
+            font-size: 1.8rem;
+            color: #4a0073;
+            margin-bottom: 1rem;
+        }
+
+        /* Input section */
+        .inpBox {
+            display: flex;
+            gap: 0.5rem;
+            width: 100%;
+        }
+
+        #input {
+            flex: 1;
+            padding: 0.5rem;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+        }
+
+        .btn, .item button {
+            background-color: #8f7e83;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover,
+        .item button:hover {
+            background-color: #732d91;
+        }
+
+        /* To-Do items container */
+        .list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+        }
+
+        /* Single to-do item */
+        .item {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            align-items: center;
+            background-color: #f3effe;
+            padding: 0.7rem 1rem;
+            border-radius: 8px;
+            transition: 0.3s ease;
+        }
+
+        .itemText {
+            font-size: 1.1rem;
+            color: #333;
+            word-break: break-word;
+        }
+
+        /* Completed task */
+        .done {
+            text-decoration: line-through;
+            color: gray;
+            opacity: 0.6;
+        }
+
+        /* Empty list message */
+        .empty {
+            text-align: center;
+            color: #888;
+            font-style: italic;
+        }
+
+    </style>
+    <!-- <link rel="stylesheet" href="./style.css"> -->
+    
+</head>
+<body>
+    <form class="main">
+        <h2 class="heading">To Do List</h2>
+        <div class="inpBox">
+            <input type="text" id="input"> 
+            <button class="btn" id="Addbtn">Add</button>
+        </div>
+        <div class="list">
+            
+        </div>
+    </form>
+
+    <script src="./script.js"></script>
+</body>
+</html>
